@@ -1,0 +1,22 @@
+name: traxy
+slug: traxy
+url: https://traxy.ai
+repo: https://github.com/traxy-ai/traxy-plugin
+category: prospecting
+tags:
+  type: mcp
+  ai_nativeness: ai-native
+  mcp_ready: true
+description: >-
+  AI GTM engine for B2B teams with an official remote MCP server (OAuth) and a public plugin with skills.
+  Finds qualified leads that match your ideal customer profile and drafts LinkedIn and email outreach.
+why_it_matters: >-
+  Lets a GTM engineer ask Claude, Cursor or Codex to find ICP-matched leads, draft outreach and review
+  replies from inside the agent, with nothing sent without the user's approval.
+closed_alternative: Apollo, Clay
+stats:
+  stars: null
+  last_commit: null
+  license: null
+submitted: '2026-12-18'
+status: active
